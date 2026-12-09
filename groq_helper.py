@@ -33,7 +33,7 @@ Research Paper:
 Remember: Stick strictly to the content above. Do not add outside information. Be detailed."""
 
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
         messages=[{"role": "user", "content": prompt}],
         max_tokens=3000,
         temperature=0,
@@ -90,7 +90,7 @@ Using ONLY the information from the abstracts above, write a complete and detail
 **References** - list all papers used"""
 
     response = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model="openai/gpt-oss-120b",
         messages=[{"role": "user", "content": prompt}],
         max_tokens=4000,
         temperature=0,
